@@ -1,0 +1,67 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap');
+
+.k2-form-container {
+    font-family: 'Prompt', sans-serif !important;
+    background-color: #f5f7fa;
+    color: #333;
+    padding: 20px;
+}
+
+.k2-card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+button, .btn, .k-button {
+    background: linear-gradient(to right, #ff9966, #ff5e62);
+    color: white !important;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+button:hover, .btn:hover, .k-button:hover {
+    opacity: 0.85;
+}
+
+input[type="text"], input[type="date"], select, textarea {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 8px;
+    width: 100%;
+    box-sizing: border-box;
+    font-family: 'Prompt', sans-serif;
+    margin-bottom: 10px;
+}
+input:focus, select:focus, textarea:focus {
+    border-color: #ff5e62;
+    outline: none;
+    box-shadow: 0 0 4px rgba(255,94,98,0.5);
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background: white;
+    margin-top: 10px;
+}
+table th {
+    background: #ff5e62;
+    color: white;
+    padding: 10px;
+    text-align: left;
+}
+table td {
+    border: 1px solid #eee;
+    padding: 8px;
+}
+table tr:nth-child(even) {
+    background: #f9f9f9;
+}
+</style>
